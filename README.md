@@ -41,3 +41,5 @@ Currently most code signing certificates rotate every 15 months (460 days);
 - [https://www.ssl.com/article/reminder-reduced-code-signing-certificate-lifecycles/](https://www.ssl.com/article/reminder-reduced-code-signing-certificate-lifecycles/)
 - [https://www.globalsign.com/en/blog/code-signing-validity-changes](https://www.globalsign.com/en/blog/code-signing-validity-changes)
 
+### Notes
+ Moved to top on 2026-11-28
